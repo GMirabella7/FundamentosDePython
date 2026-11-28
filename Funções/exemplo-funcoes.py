@@ -48,3 +48,23 @@ def dobro(num) :
     print(f"O dobro de {num} é {num*2}")
 
 dobro(43)
+
+print()
+
+print("-----------FUNÇÕES COM RETORNO------------")
+
+def devolverLivro(livro) :
+    return livro
+
+devolucao = devolverLivro("O Peregrino")
+
+print(f"Você tem que devolver o livro: {devolucao}")
+
+print("-----------------------")
+
+def triplo(n) :
+    return n * 3
+
+varTriplo = triplo(30)
+
+print(f"O triplo é {varTriplo}")
