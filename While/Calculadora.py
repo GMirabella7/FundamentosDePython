@@ -14,6 +14,7 @@ while opcao != 0 :
     print("0) Sair")
     print()
     opcao = int(input("Opção: "))
+    print()
     while opcao < 0 or opcao > 4 :
         print("Escolha uma opção disponível:")
         opcao = int(input("Opção: "))
@@ -63,5 +64,4 @@ while opcao != 0 :
             opcao = 0
 
     print()
-
 print("Fim do programa.")
