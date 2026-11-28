@@ -23,7 +23,7 @@ if opcao == 1 :
 
     print(f"Soma total: {total}")
 
-else:
+elif opcao == 2:
     print()
     print("Você escolheu a opção 2")
 
