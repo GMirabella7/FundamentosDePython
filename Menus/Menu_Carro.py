@@ -11,4 +11,4 @@ if opcao == 1 :
     print("Você irá com seu próprio carro 🚗")
 elif opcao == 2:
     print()
-    print("Você irá de Ober 🚗")
+    print("Você irá de Uber 🚗")
