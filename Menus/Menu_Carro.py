@@ -26,4 +26,4 @@ elif opcao == 5:
     print("Você irá de bicicleta 🚲")
 else:
     print()
-    print("Opção inválida")
+    print("❌ Opção inválida ❌")
