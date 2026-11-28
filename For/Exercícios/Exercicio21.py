@@ -6,4 +6,4 @@ for x in range(1, 16):
     num = int(input("Digite um número: "))
     total = total + num
 
-print(f"Soma total: {total}")
+print(f"A soma total é: {total}")
