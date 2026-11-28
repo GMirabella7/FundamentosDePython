@@ -14,6 +14,7 @@ while opcao != 2 :
     print()
 
     if opcao != 1 and opcao != 2 :
-        print("Escolha uma opção disponível:")
-        opcao = int(input("Opção: "))
-        print()
+        while opcao != 1 and opcao != 2 :
+            print("Escolha uma opção disponível:")
+            opcao = int(input("Opção: "))
+            print()
