@@ -5,7 +5,7 @@ os.system("cls" if os.name == "nt" else "clear")
 
 produto = {"nome": "Camiseta", "preço": 50, "estoque": 100}
 
-produto["preço"] = ((produto["preço"] / 100) * 10) + produto["preço"]
+produto["preço"] = round(((produto["preço"] / 100) * 10) + produto["preço"])
 produto["categoria"] = "Roupas"
 
 print(produto)
