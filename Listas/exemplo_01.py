@@ -1,3 +1,5 @@
+# Crie uma lista com 5 frutas. Adicione mais uma no final, remova a segunda e mostre a lista final
+
 import os
 os.system("cls" if os.name == "nt" else "clear")
 
