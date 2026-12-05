@@ -1,6 +1,3 @@
-# Crie uma agenda (dicionário) com 3 contatos (nome → telefone). Peça um nome ao usuário e mostre o telefone;
-# se não existir, mostre "Contato não encontrado"
-
 import os
 os.system("cls" if os.name == "nt" else "clear")
 
